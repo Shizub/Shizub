@@ -1,5 +1,5 @@
 {
- "key": "dd70429",
+ "key": "a6b51147",
  "stars": 6,
  "contributions": 1224,
  "repos": 4,
@@ -130,13 +130,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 13
  },
  "pins": [
